@@ -1,0 +1,161 @@
+# Testi in italiano. Devono avere le stesse chiavi di en.yml.
+
+lang_name: Italiano
+tagline: "Stelle di massa intermedia e i loro sistemi planetari"
+
+nav:
+  home: Home
+  research: Ricerca
+  publications: Pubblicazioni
+  talks: Seminari
+  team: Gruppo
+  contact: Contatti
+
+common:
+  skip: Vai al contenuto
+  language: Lingua
+  menu: Menu principale
+  draft: "Versione di prova riservata ai membri di SIESTA. Non è ancora pubblica: per favore non condividere il link."
+  footer_institutions: "INAF Palermo · CAB (CSIC-INTA) · Univ. di Granada · IAC – Univ. di La Laguna · Univ. delle Isole Baleari"
+  to_be_added: "da aggiungere"
+
+home:
+  title: "SIESTA – Stelle di massa intermedia e i loro pianeti"
+  eyebrow: Collaborazione scientifica
+  headline: "Dai dischi protoplanetari alle nane bianche: l'intera vita dei sistemi planetari"
+  lead: "SIESTA è una collaborazione internazionale che studia come nascono, evolvono e terminano i sistemi planetari attorno a stelle di massa intermedia (1,5–3,5 masse solari)."
+  cta_research: La nostra ricerca
+  cta_team: Il gruppo
+  stats:
+    - value: "9"
+      label: ricercatori
+    - value: "5"
+      label: istituti in Italia e Spagna
+    - value: "4"
+      label: articoli su A&A dal 2024
+  about_title: Chi siamo
+  about:
+    - "Siamo astrofisici italiani e spagnoli che studiano il legame tra la formazione dei pianeti e l'evoluzione della stella ospite. Solo circa il 5% delle stelle con pianeti noti ha tra 1,5 e 3 masse solari: è in questo vuoto che lavoriamo."
+    - "La nostra missione è capire come pianeti, dischi, esocomete e asteroidi lasciano la loro impronta sulle stelle di massa intermedia, e come questa impronta cambia nel corso della vita della stella."
+  how_title: Come lavoriamo
+  how:
+    - "Spettroscopia ad alta risoluzione, fotometria dallo spazio (TESS, Gaia) e modelli di struttura ed evoluzione stellare."
+    - "Riunioni online ogni due o tre settimane e workshop in presenza."
+    - "Collaborazione aperta: nuove idee, dati e collaboratori sono i benvenuti."
+  latest_title: Ultime pubblicazioni
+  see_all: Tutte le pubblicazioni
+
+research:
+  title: Ricerca
+  lead: "Seguiamo la stella e il suo sistema planetario fase per fase: ogni linea di ricerca studia uno stadio dell'evoluzione stellare."
+  diagram_title: "SIESTA segue il sistema planetario per tutta la vita della sua stella"
+  phases:
+    - name: Pre-sequenza principale
+      text: "Stelle T Tauri e di Herbig; dischi di gas e polvere"
+      lines: "Linee 1, 2 e 3"
+    - name: Sequenza principale
+      text: "Stelle A e F; dischi di detriti ed esocomete"
+      lines: "Linee 3, 4, 5 e 6"
+      highlight: true
+    - name: Giganti rosse
+      text: "L'inviluppo convettivo diluisce l'impronta planetaria"
+      lines: "Linee 3 e 7"
+    - name: Nane bianche
+      text: "Accrescimento di asteroidi rocciosi"
+      lines: "Linea 7"
+  diagram_note: "La sequenza principale (evidenziata) collega i dischi delle stelle giovani alle nane bianche contaminate."
+  lines_title: Linee di ricerca
+  ongoing: in corso
+  in_preparation: in preparazione
+  lines:
+    - title: "Dischi protoplanetari e gioviani caldi"
+      text: "Attorno a stelle di 1,5–3 masse solari, le orbite dei gioviani caldi sembrano fissate dal disco interno di gas, troncato dalla magnetosfera, e non dalla polvere."
+    - title: "Litio, rotazione e accrescimento nelle stelle giovani di massa intermedia"
+      text: "La più ampia analisi del litio finora in stelle T Tauri di massa intermedia e di Herbig (71 stelle), con evidenze di disk-locking e di accrescimento magnetosferico."
+    - title: "La correlazione pianeti-metallicità"
+      text: "Perché il legame tra metallicità stellare e pianeti giganti è debole nelle stelle giovani e di sequenza principale ma forte nelle giganti rosse."
+    - title: "Abbondanze chimiche e accrescimento di detriti rocciosi"
+      text: "Le abbondanze di C, O, Mg, Si, Ca, Ti, Fe, Ni e Ba nelle stelle A e F precoci indicano una contaminazione superficiale da materiale roccioso ricco di silicati."
+    - title: "Dischi di detriti ricchi di gas ed esocomete"
+      status: ongoing
+      text: "Ricerca di accrescimento tramite il velamento delle righe fotosferiche, con spettri X-shooter, HARPS e HERMES; il caso di riferimento è 49 Ceti."
+    - title: "Nuovi metodi di rivelazione"
+      status: ongoing
+      text: "Ricerca di pianeti attorno a stelle di tipo precoce con l'effetto Doppler fotometrico, dove velocità radiali e transiti sono in difficoltà."
+    - title: "Fasi finali: giganti rosse e nane bianche"
+      status: in_preparation
+      text: "Binarie nana bianca + stella FGK e nane bianche contaminate come traccianti della composizione degli esopianeti."
+  highlight_title: Risultato chiave
+  highlight: "Le stelle di tipo precoce di sequenza principale potrebbero essere l'anello mancante del ciclo chimico dei sistemi planetari: dalla polvere intrappolata nei giovani dischi di transizione agli asteroidi rocciosi che cadono sulle nane bianche."
+  highlight_ref: "Maldonado et al. 2026, A&A 714, A265"
+
+publications:
+  title: Pubblicazioni
+  lead: "Articoli dei membri di SIESTA sulle stelle di massa intermedia e i loro pianeti, dal più recente."
+  key_result: Risultato principale
+  results:
+    rocky-debris: "Le stelle A e F con pianeti mostrano un eccesso di O e Ni: segno di accrescimento di detriti rocciosi già in sequenza principale."
+    lithium: "Il 25–30% delle stelle giovani di massa intermedia ha litio molto al di sotto del valore cosmico; il disk-locking funziona in queste stelle."
+    metallicity: "La correlazione pianeti-metallicità è debole prima e durante la sequenza principale e forte nelle giganti rosse."
+    gas-not-dust: "In 47 stelle di massa intermedia, la migrazione dei gioviani caldi si arresta al disco di gas, non a quello di polvere."
+
+talks:
+  title: Seminari
+  lead: "Presentazioni dei risultati di SIESTA a congressi e seminari."
+  speaker: Relatore
+  venue: Sede
+  slides: Diapositive (PDF)
+  based_on: Basato su
+  messages:
+    rocky-debris-talk: "Le stelle di tipo precoce di sequenza principale sono l'anello mancante del ciclo chimico dei sistemi planetari."
+    metallicity-talk: "L'evoluzione stellare e l'accrescimento di materiale povero di metalli spiegano una correlazione pianeti-metallicità debole."
+
+team:
+  title: Gruppo
+  lead: "Nove ricercatori di cinque istituti in Italia e Spagna."
+  filter: Istituto
+  all: Tutti
+  showing_one: "1 membro"
+  showing_many: "{n} membri"
+  coordinator: Coordinatore
+  institution_tbc: "Istituto da confermare"
+  other: Altri
+  photo_alt: "Foto di {name}"
+  email: E-mail
+  members:
+    maldonado:
+      topics: [Abbondanze chimiche, Pianeti-metallicità, Nane bianche]
+      bio: "Coordina SIESTA. Studia la composizione chimica delle stelle con pianeti, dalle stelle giovani alle giganti e alle nane bianche, per capire l'origine della correlazione pianeti-metallicità."
+    mendigutia:
+      topics: [Stelle di Herbig, Accrescimento, Litio]
+      bio: "Studia le stelle di Herbig e le T Tauri di massa intermedia: accrescimento magnetosferico, litio e il ruolo del disco di gas nella migrazione dei gioviani caldi."
+    montesinos:
+      topics: [Spettroscopia, Stelle giovani, Dischi di detriti]
+      bio: "Analizza spettri di stelle giovani e di stelle con dischi di detriti, come 49 Ceti, confrontandoli con modelli sintetici."
+    mirouh:
+      topics: [Interni stellari, Evoluzione stellare]
+      bio: "Modella la struttura interna e l'evoluzione delle stelle per interpretare come cambia l'impronta chimica dei pianeti nel corso della vita stellare."
+    villaver:
+      topics: [Evoluzione stellare, Stelle evolute]
+      bio: "Studia l'evoluzione stellare e il destino dei sistemi planetari attorno a stelle evolute, dalle giganti rosse alle nane bianche."
+    rebollido:
+      topics: [Esocomete, Dischi di detriti]
+      bio: "Studia esocomete e dischi di detriti ricchi di gas. Prepara con Ignacio Mendigutía lo studio dell'accrescimento in queste stelle."
+    barcelo:
+      topics: [Fotometria dallo spazio, Pulsazioni, Doppler fotometrico]
+      bio: "Lavora con la fotometria dallo spazio e le pulsazioni stellari. Sviluppa un metodo per rivelare pianeti attorno a stelle di tipo precoce con l'effetto Doppler fotometrico."
+    fullana:
+      topics: [Litio, Stelle giovani]
+      bio: "Studia il litio e l'evoluzione delle stelle giovani di massa intermedia."
+    gragera:
+      topics: [Metallicità, Stelle di massa intermedia]
+      bio: "Studia la metallicità delle stelle di massa intermedia in diverse fasi evolutive."
+
+contact:
+  title: Contatti
+  lead: "Ti interessano i pianeti attorno alle stelle di massa intermedia? Siamo aperti a nuovi collaboratori, dati e idee."
+  email_title: Scrivici
+  email_tbd: "L'indirizzo di contatto del gruppo sarà pubblicato a breve."
+  meetings_title: Riunioni
+  meetings: "Ci riuniamo online ogni due o tre settimane e organizziamo workshop in presenza. I membri del consorzio ricevono il calendario per e-mail."
+  where_title: Dove siamo

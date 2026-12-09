@@ -1,0 +1,161 @@
+# English texts. es.yml and it.yml must keep the same keys.
+
+lang_name: English
+tagline: "Intermediate-mass stars and their planetary systems"
+
+nav:
+  home: Home
+  research: Research
+  publications: Publications
+  talks: Talks
+  team: Team
+  contact: Contact
+
+common:
+  skip: Skip to content
+  language: Language
+  menu: Main menu
+  draft: "Draft version for SIESTA members only. Not public yet: please do not share the link."
+  footer_institutions: "INAF Palermo · CAB (CSIC-INTA) · Univ. Granada · IAC – Univ. La Laguna · Univ. Balearic Islands"
+  to_be_added: "to be added"
+
+home:
+  title: "SIESTA – Intermediate-mass stars and their planets"
+  eyebrow: Research collaboration
+  headline: "From protoplanetary discs to white dwarfs: the whole life of planetary systems"
+  lead: "SIESTA is an international collaboration that studies how planetary systems form, evolve and end around intermediate-mass stars (1.5–3.5 solar masses)."
+  cta_research: Our research
+  cta_team: Meet the team
+  stats:
+    - value: "9"
+      label: researchers
+    - value: "5"
+      label: institutions in Italy and Spain
+    - value: "4"
+      label: papers in A&A since 2024
+  about_title: Who we are
+  about:
+    - "We are astrophysicists from Italy and Spain studying the link between planet formation and the evolution of the host star. Only about 5% of known planet hosts have between 1.5 and 3 solar masses: that gap is where we work."
+    - "Our mission is to understand how planets, discs, exocomets and asteroids leave their mark on intermediate-mass stars, and how that mark changes over the life of the star."
+  how_title: How we work
+  how:
+    - "High-resolution spectroscopy, space photometry (TESS, Gaia) and models of stellar interiors and evolution."
+    - "Online meetings every two to three weeks, plus face-to-face workshops."
+    - "Open collaboration: new ideas, data and collaborators are welcome."
+  latest_title: Latest publications
+  see_all: All publications
+
+research:
+  title: Research
+  lead: "We follow the star and its planetary system phase by phase: each research line studies one stage of stellar evolution."
+  diagram_title: "SIESTA follows the planetary system through the whole life of its star"
+  phases:
+    - name: Pre-main sequence
+      text: "T Tauri and Herbig stars; gas and dust discs"
+      lines: "Lines 1, 2 and 3"
+    - name: Main sequence
+      text: "A and F stars; debris discs and exocomets"
+      lines: "Lines 3, 4, 5 and 6"
+      highlight: true
+    - name: Red giants
+      text: "Convective envelopes dilute the planetary signature"
+      lines: "Lines 3 and 7"
+    - name: White dwarfs
+      text: "Accretion of rocky asteroids"
+      lines: "Line 7"
+  diagram_note: "The main sequence (highlighted) links the discs of young stars with polluted white dwarfs."
+  lines_title: Research lines
+  ongoing: ongoing
+  in_preparation: in preparation
+  lines:
+    - title: "Protoplanetary discs and hot Jupiters"
+      text: "Around 1.5–3 solar-mass stars, hot Jupiter orbits seem to be set by the inner gas disc, truncated by the stellar magnetosphere, rather than by the dust."
+    - title: "Lithium, rotation and accretion in young intermediate-mass stars"
+      text: "The largest lithium analysis to date of intermediate-mass T Tauri and Herbig stars (71 stars), with evidence of disk-locking and magnetospheric accretion."
+    - title: "The planet–metallicity correlation"
+      text: "Why the link between stellar metallicity and giant planets is weak in young and main-sequence stars but strong in red giants."
+    - title: "Chemical abundances and rocky debris accretion"
+      text: "Abundances of C, O, Mg, Si, Ca, Ti, Fe, Ni and Ba in A and early-F stars point to surface pollution by silicate-rich rocky material."
+    - title: "Gas-rich debris discs and exocomets"
+      status: ongoing
+      text: "A search for accretion through the veiling of photospheric lines, using X-shooter, HARPS and HERMES spectra; 49 Ceti is the test case."
+    - title: "New detection methods"
+      status: ongoing
+      text: "Looking for planets around early-type stars with the photometric Doppler effect, where radial velocities and transits struggle."
+    - title: "Late stages: red giants and white dwarfs"
+      status: in_preparation
+      text: "White dwarf + FGK binaries and polluted white dwarfs as tracers of the bulk composition of exoplanets."
+  highlight_title: Key finding
+  highlight: "Early-type main-sequence stars may be the missing link in the chemical life cycle of planetary systems: from dust trapped in young transition discs to rocky asteroids falling onto white dwarfs."
+  highlight_ref: "Maldonado et al. 2026, A&A 714, A265"
+
+publications:
+  title: Publications
+  lead: "Papers by SIESTA members on intermediate-mass stars and their planets, newest first."
+  key_result: Key result
+  results:
+    rocky-debris: "A and F stars with planets show excess O and Ni: a sign of rocky debris accretion already on the main sequence."
+    lithium: "25–30% of young intermediate-mass stars have lithium well below the cosmic value; disk-locking works in these stars."
+    metallicity: "The planet–metallicity correlation is weak before and on the main sequence and strong in red giants."
+    gas-not-dust: "In 47 intermediate-mass stars, hot Jupiter migration stops at the gas disc, not at the dust disc."
+
+talks:
+  title: Talks
+  lead: "Presentations of SIESTA results at conferences and seminars."
+  speaker: Speaker
+  venue: Venue
+  slides: Slides (PDF)
+  based_on: Based on
+  messages:
+    rocky-debris-talk: "Early-type main-sequence stars are the missing link in the chemical life cycle of planetary systems."
+    metallicity-talk: "Stellar evolution and the accretion of metal-poor material explain a weak planet–metallicity correlation."
+
+team:
+  title: Team
+  lead: "Nine researchers from five institutions in Italy and Spain."
+  filter: Institution
+  all: All
+  showing_one: "Showing 1 member"
+  showing_many: "Showing {n} members"
+  coordinator: Coordinator
+  institution_tbc: "Institution to be confirmed"
+  other: Other
+  photo_alt: "Photo of {name}"
+  email: E-mail
+  members:
+    maldonado:
+      topics: [Chemical abundances, Planet–metallicity, White dwarfs]
+      bio: "Coordinates SIESTA. Studies the chemical composition of stars with planets, from young stars to giants and white dwarfs, to understand the origin of the planet–metallicity correlation."
+    mendigutia:
+      topics: [Herbig stars, Accretion, Lithium]
+      bio: "Works on Herbig and intermediate-mass T Tauri stars: magnetospheric accretion, lithium and the role of the gas disc in the migration of hot Jupiters."
+    montesinos:
+      topics: [Spectroscopy, Young stars, Debris discs]
+      bio: "Analyses spectra of young stars and of stars with debris discs, such as 49 Ceti, comparing them with synthetic models."
+    mirouh:
+      topics: [Stellar interiors, Stellar evolution]
+      bio: "Models stellar interiors and evolution to interpret how the chemical signature of planets changes over the life of a star."
+    villaver:
+      topics: [Stellar evolution, Evolved stars]
+      bio: "Studies stellar evolution and the fate of planetary systems around evolved stars, from red giants to white dwarfs."
+    rebollido:
+      topics: [Exocomets, Debris discs]
+      bio: "Works on exocomets and gas-rich debris discs. Together with Ignacio Mendigutía, prepares the study of accretion in these stars."
+    barcelo:
+      topics: [Space photometry, Pulsations, Photometric Doppler]
+      bio: "Works on space photometry and stellar pulsations. Develops a method to detect planets around early-type stars with the photometric Doppler effect."
+    fullana:
+      topics: [Lithium, Young stars]
+      bio: "Studies lithium and the evolution of young intermediate-mass stars."
+    gragera:
+      topics: [Metallicity, Intermediate-mass stars]
+      bio: "Studies the metallicity of intermediate-mass stars at different evolutionary stages."
+
+contact:
+  title: Contact
+  lead: "Interested in planets around intermediate-mass stars? We are open to new collaborators, data and ideas."
+  email_title: Write to us
+  email_tbd: "The group's contact address will be published soon."
+  meetings_title: Meetings
+  meetings: "We meet online every two to three weeks and organise face-to-face workshops. Members of the consortium receive the calendar by e-mail."
+  where_title: Where we are

@@ -1,0 +1,148 @@
+# Shared data for every language.
+# Text that changes with the language lives in en.yml, es.yml and it.yml.
+
+# While true, every page carries <meta name="robots" content="noindex">,
+# robots.txt blocks search engines, and a "draft" banner is shown.
+# Set to false when the consortium agrees to open the site.
+draft: true
+
+name: SIESTA
+full_name: "Stellar evolution of Intermediate-mass stars with Exo-comets, discS, planeTs and Asteroids"
+
+# First language is the default one.
+languages: [en, es, it]
+
+# Group contact. Leave empty until decided: pages then show a placeholder.
+contact_email: ""
+
+institutions:
+  INAF: "INAF – Osservatorio Astronomico di Palermo"
+  CAB: "Centro de Astrobiología (CSIC-INTA)"
+  UGR: "Universidad de Granada"
+  IAC: "Instituto de Astrofísica de Canarias / Universidad de La Laguna"
+  UIB: "IAC3 – Universitat de les Illes Balears"
+  CAB-UCM: "Centro de Astrobiología / Universidad Complutense de Madrid"
+
+# Team members, in display order.
+# photo: path under assets/img/team/ (leave empty to show initials).
+# Upload a photo only after the person has agreed to publish it.
+# links: fill in when each member sends them.
+members:
+  - id: maldonado
+    name: Jesús Maldonado Prado
+    initials: JM
+    institution: INAF
+    coordinator: true
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: mendigutia
+    name: Ignacio Mendigutía
+    initials: IM
+    institution: CAB
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: montesinos
+    name: Benjamín Montesinos
+    initials: BM
+    institution: CAB
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: mirouh
+    name: Giovanni M. Mirouh
+    initials: GM
+    institution: UGR
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: villaver
+    name: Eva Villaver
+    initials: EV
+    institution: IAC
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: rebollido
+    name: Isabel Rebollido
+    initials: IR
+    institution: ""        # to be confirmed
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: barcelo
+    name: Sebastià Barceló Forteza
+    initials: SB
+    institution: UIB
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: fullana
+    name: Lucía Fullana-García
+    initials: LF
+    institution: CAB
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+  - id: gragera
+    name: José Luis Gragera-Más
+    initials: JG
+    institution: CAB-UCM
+    photo: ""
+    email: ""
+    orcid: ""
+    ads: ""
+
+# Publications, newest first. "result" is translated in each language file
+# under publications.results.<id>.
+publications:
+  - id: rocky-debris
+    year: 2026
+    authors: "Maldonado, J., Mendigutía, I., Barceló Forteza, S., Mirouh, G. M., Montesinos, B., Villaver, E."
+    title: "Signatures of rocky debris accretion in AF-type planet hosts"
+    journal: "A&A 714, A265"
+    doi: "10.1051/0004-6361/202661077"
+  - id: lithium
+    year: 2026
+    authors: "Mendigutía, I., Campbell-White, J., Montesinos, B., Maldonado, J., Fullana-García, L., Mirouh, G. M., et al."
+    title: "Lithium and the evolution of intermediate-mass T Tauri and Herbig stars. Rotation, accretion, and planets"
+    journal: "A&A 709, A221"
+    doi: "10.1051/0004-6361/202659302"
+  - id: metallicity
+    year: 2025
+    authors: "Maldonado, J., Mirouh, G. M., Mendigutía, I., Montesinos, B., Gragera-Más, J. L., Villaver, E."
+    title: "Intermediate-mass stars and the origin of the gas-giant planet-metallicity correlation"
+    journal: "A&A 695, A27"
+    doi: "10.1051/0004-6361/202453328"
+  - id: gas-not-dust
+    year: 2024
+    authors: "Mendigutía, I., Lillo-Box, J., Vioque, M., Maldonado, J., Montesinos, B., Huélamo, N., Wang, J."
+    title: "Gas, not dust: Migration of TESS/Gaia hot Jupiters possibly halted by the magnetospheres of protoplanetary disks"
+    journal: "A&A 686, L1"
+    doi: "10.1051/0004-6361/202449368"
+
+# Talks. Fill in venue and date; put slide PDFs in assets/talks/ and name them here.
+talks:
+  - id: rocky-debris-talk
+    title: "From MS to WDs: signatures of rocky debris accretion in AF-type planet hosts"
+    speaker: Jesús Maldonado Prado
+    venue: ""
+    date: ""
+    slides: ""
+    paper: rocky-debris
+  - id: metallicity-talk
+    title: "Gas-giant planets in intermediate-mass stars: the role of the host star"
+    speaker: Jesús Maldonado Prado
+    venue: ""
+    date: ""
+    slides: ""
+    paper: metallicity

@@ -1,0 +1,161 @@
+# Textos en español. Deben tener las mismas claves que en.yml.
+
+lang_name: Español
+tagline: "Estrellas de masa intermedia y sus sistemas planetarios"
+
+nav:
+  home: Inicio
+  research: Investigación
+  publications: Publicaciones
+  talks: Charlas
+  team: Equipo
+  contact: Contacto
+
+common:
+  skip: Ir al contenido
+  language: Idioma
+  menu: Menú principal
+  draft: "Versión de prueba solo para miembros de SIESTA. Aún no es pública: por favor, no compartas el enlace."
+  footer_institutions: "INAF Palermo · CAB (CSIC-INTA) · Univ. de Granada · IAC – Univ. de La Laguna · Univ. de las Illes Balears"
+  to_be_added: "por añadir"
+
+home:
+  title: "SIESTA – Estrellas de masa intermedia y sus planetas"
+  eyebrow: Colaboración científica
+  headline: "De los discos protoplanetarios a las enanas blancas: la vida completa de los sistemas planetarios"
+  lead: "SIESTA es una colaboración internacional que estudia cómo nacen, evolucionan y terminan los sistemas planetarios alrededor de estrellas de masa intermedia (1,5–3,5 masas solares)."
+  cta_research: Nuestra investigación
+  cta_team: Conoce al equipo
+  stats:
+    - value: "9"
+      label: investigadores
+    - value: "5"
+      label: instituciones en Italia y España
+    - value: "4"
+      label: artículos en A&A desde 2024
+  about_title: Quiénes somos
+  about:
+    - "Somos astrofísicos de Italia y España que estudiamos la conexión entre la formación de planetas y la evolución de su estrella. Solo un 5 % de las estrellas con planetas conocidas tiene entre 1,5 y 3 masas solares: ese hueco es nuestro campo de trabajo."
+    - "Nuestra misión es entender cómo los planetas, discos, exocometas y asteroides dejan su huella en estrellas de masa intermedia, y cómo esa huella cambia a lo largo de la vida de la estrella."
+  how_title: Cómo trabajamos
+  how:
+    - "Espectroscopía de alta resolución, fotometría espacial (TESS, Gaia) y modelos de interior y evolución estelar."
+    - "Reuniones en línea cada dos o tres semanas y encuentros presenciales."
+    - "Colaboración abierta: son bienvenidas nuevas ideas, datos y colaboradores."
+  latest_title: Últimas publicaciones
+  see_all: Todas las publicaciones
+
+research:
+  title: Investigación
+  lead: "Seguimos a la estrella y a su sistema planetario fase a fase: cada línea estudia una etapa de la evolución estelar."
+  diagram_title: "SIESTA sigue al sistema planetario durante toda la vida de la estrella"
+  phases:
+    - name: Pre-secuencia principal
+      text: "Estrellas T Tauri y Herbig; discos de gas y polvo"
+      lines: "Líneas 1, 2 y 3"
+    - name: Secuencia principal
+      text: "Estrellas A y F; discos de escombros y exocometas"
+      lines: "Líneas 3, 4, 5 y 6"
+      highlight: true
+    - name: Gigantes rojas
+      text: "La envoltura convectiva diluye la huella planetaria"
+      lines: "Líneas 3 y 7"
+    - name: Enanas blancas
+      text: "Acreción de asteroides rocosos"
+      lines: "Línea 7"
+  diagram_note: "La secuencia principal (resaltada) es el eslabón que une los discos de las estrellas jóvenes con las enanas blancas contaminadas."
+  lines_title: Líneas de investigación
+  ongoing: en curso
+  in_preparation: en preparación
+  lines:
+    - title: "Discos protoplanetarios y júpiteres calientes"
+      text: "En estrellas de 1,5–3 masas solares, las órbitas de los júpiteres calientes parecen fijadas por el disco interno de gas, truncado por la magnetosfera, y no por el polvo."
+    - title: "Litio, rotación y acreción en estrellas jóvenes de masa intermedia"
+      text: "El mayor análisis de litio hasta la fecha en estrellas T Tauri de masa intermedia y Herbig (71 estrellas), con evidencia de disk-locking y acreción magnetosférica."
+    - title: "La correlación planeta-metalicidad"
+      text: "Por qué la relación entre metalicidad estelar y planetas gigantes es débil en estrellas jóvenes y de secuencia principal, pero fuerte en gigantes rojas."
+    - title: "Abundancias químicas y acreción de restos rocosos"
+      text: "Las abundancias de C, O, Mg, Si, Ca, Ti, Fe, Ni y Ba en estrellas A y F tempranas apuntan a una contaminación superficial por material rocoso rico en silicatos."
+    - title: "Discos de escombros ricos en gas y exocometas"
+      status: ongoing
+      text: "Búsqueda de acreción mediante el velado de líneas fotosféricas, con espectros de X-shooter, HARPS y HERMES; el caso de referencia es 49 Ceti."
+    - title: "Nuevos métodos de detección"
+      status: ongoing
+      text: "Búsqueda de planetas en estrellas de tipo temprano mediante el efecto Doppler fotométrico, donde las velocidades radiales y los tránsitos tienen dificultades."
+    - title: "Fases finales: gigantes rojas y enanas blancas"
+      status: in_preparation
+      text: "Binarias enana blanca + estrella FGK y enanas blancas contaminadas como trazadores de la composición de los exoplanetas."
+  highlight_title: Resultado clave
+  highlight: "Las estrellas de tipo temprano en la secuencia principal podrían ser el eslabón perdido del ciclo químico de los sistemas planetarios: del polvo atrapado en los discos de transición jóvenes a los asteroides rocosos que caen sobre las enanas blancas."
+  highlight_ref: "Maldonado et al. 2026, A&A 714, A265"
+
+publications:
+  title: Publicaciones
+  lead: "Artículos de miembros de SIESTA sobre estrellas de masa intermedia y sus planetas, del más reciente al más antiguo."
+  key_result: Resultado principal
+  results:
+    rocky-debris: "Las estrellas A y F con planetas muestran exceso de O y Ni: señal de acreción de restos rocosos ya en la secuencia principal."
+    lithium: "Un 25–30 % de las estrellas jóvenes de masa intermedia tiene litio muy por debajo del valor cósmico; el disk-locking funciona en ellas."
+    metallicity: "La correlación planeta-metalicidad es débil antes y durante la secuencia principal y fuerte en gigantes rojas."
+    gas-not-dust: "En 47 estrellas de masa intermedia, la migración de los júpiteres calientes se detiene en el disco de gas, no en el de polvo."
+
+talks:
+  title: Charlas
+  lead: "Presentaciones de los resultados de SIESTA en congresos y seminarios."
+  speaker: Ponente
+  venue: Lugar
+  slides: Diapositivas (PDF)
+  based_on: Basada en
+  messages:
+    rocky-debris-talk: "Las estrellas de tipo temprano en la secuencia principal son el eslabón perdido del ciclo químico de los sistemas planetarios."
+    metallicity-talk: "La evolución estelar y la acreción de material pobre en metales explican una correlación planeta-metalicidad débil."
+
+team:
+  title: Equipo
+  lead: "Nueve investigadores de cinco instituciones de Italia y España."
+  filter: Institución
+  all: Todas
+  showing_one: "Mostrando 1 miembro"
+  showing_many: "Mostrando {n} miembros"
+  coordinator: Coordinador
+  institution_tbc: "Institución por confirmar"
+  other: Otras
+  photo_alt: "Foto de {name}"
+  email: Correo
+  members:
+    maldonado:
+      topics: [Abundancias químicas, Planeta-metalicidad, Enanas blancas]
+      bio: "Coordina SIESTA. Estudia la composición química de estrellas con planetas, de las estrellas jóvenes a las gigantes y enanas blancas, para entender el origen de la correlación planeta-metalicidad."
+    mendigutia:
+      topics: [Estrellas Herbig, Acreción, Litio]
+      bio: "Investiga estrellas Herbig y T Tauri de masa intermedia: acreción magnetosférica, litio y el papel del disco de gas en la migración de los júpiteres calientes."
+    montesinos:
+      topics: [Espectroscopía, Estrellas jóvenes, Discos de escombros]
+      bio: "Analiza espectros de estrellas jóvenes y de estrellas con discos de escombros, como 49 Ceti, comparándolos con modelos sintéticos."
+    mirouh:
+      topics: [Interiores estelares, Evolución estelar]
+      bio: "Modela el interior y la evolución de las estrellas para interpretar cómo cambia la huella química de los planetas a lo largo de la vida estelar."
+    villaver:
+      topics: [Evolución estelar, Estrellas evolucionadas]
+      bio: "Estudia la evolución estelar y el destino de los sistemas planetarios en estrellas evolucionadas, de las gigantes rojas a las enanas blancas."
+    rebollido:
+      topics: [Exocometas, Discos de escombros]
+      bio: "Investiga exocometas y discos de escombros ricos en gas. Prepara con Ignacio Mendigutía el estudio de la acreción en estas estrellas."
+    barcelo:
+      topics: [Fotometría espacial, Pulsaciones, Doppler fotométrico]
+      bio: "Trabaja con fotometría espacial y pulsaciones estelares. Desarrolla un método para detectar planetas en estrellas de tipo temprano con el efecto Doppler fotométrico."
+    fullana:
+      topics: [Litio, Estrellas jóvenes]
+      bio: "Estudia el litio y la evolución de las estrellas jóvenes de masa intermedia."
+    gragera:
+      topics: [Metalicidad, Estrellas de masa intermedia]
+      bio: "Estudia la metalicidad de estrellas de masa intermedia en distintas fases evolutivas."
+
+contact:
+  title: Contacto
+  lead: "¿Te interesan los planetas alrededor de estrellas de masa intermedia? Estamos abiertos a nuevos colaboradores, datos e ideas."
+  email_title: Escríbenos
+  email_tbd: "Pronto publicaremos la dirección de contacto del grupo."
+  meetings_title: Reuniones
+  meetings: "Nos reunimos en línea cada dos o tres semanas y organizamos encuentros presenciales. Los miembros del consorcio reciben el calendario por correo."
+  where_title: Dónde estamos
