@@ -142,7 +142,7 @@ talks:
   - id: metallicity-talk
     title: "Gas-giant planets in intermediate-mass stars: the role of the host star"
     speaker: Jesús Maldonado Prado
-    venue: ""
-    date: ""
-    slides: ""
+    venue: "EXOPA meeting"
+    date: "2024-11-06"
+    slides: "jmaldonado_EXOPA_2024-11-06.pdf"
     paper: metallicity
