@@ -135,14 +135,14 @@ talks:
   - id: rocky-debris-talk
     title: "From MS to WDs: signatures of rocky debris accretion in AF-type planet hosts"
     speaker: Jesús Maldonado Prado
-    venue: ""
-    date: ""
-    slides: ""
+    venue: "EXOPA meetings - Osservatorio astronomico di Palermo"
+    date: "2026-11-10"
+    slides: "early_AF_abundances_v2.pdf"
     paper: rocky-debris
   - id: metallicity-talk
     title: "Gas-giant planets in intermediate-mass stars: the role of the host star"
     speaker: Jesús Maldonado Prado
-    venue: "EXOPA meeting"
+    venue: "EXOPA meetings - Osservatorio astronomico di Palermo"
     date: "2024-11-06"
     slides: "jmaldonado_EXOPA_2024-11-06.pdf"
     paper: metallicity
