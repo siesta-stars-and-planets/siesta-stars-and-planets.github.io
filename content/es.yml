@@ -108,7 +108,7 @@ talks:
   based_on: Basada en
   messages:
     rocky-debris-talk: "Las estrellas de tipo temprano en la secuencia principal son el eslabón perdido del ciclo químico de los sistemas planetarios."
-    on-solar-talk: "Las estrellas diversas del Sol nos explican la correlación planeta-metalicidad a lo largo del diagrama HR."
+    non-solar-talk: "Las estrellas distintas del Sol nos ayudan a entender la correlación planeta-metalicidad a lo largo del diagrama HR."
     metallicity-talk: "La evolución estelar y la acreción de material pobre en metales explican una correlación planeta-metalicidad débil."
 
 team:

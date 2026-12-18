@@ -108,7 +108,7 @@ talks:
   based_on: Basato su
   messages:
     rocky-debris-talk: "Le stelle di tipo precoce di sequenza principale sono l'anello mancante del ciclo chimico dei sistemi planetari."
-    on-solar-talk: "Le stelle diverse dal Sole ci aiutanno a capire la correlazione pianeta-metallicità atraverso il diagrama HR."
+    non-solar-talk: "Le stelle diverse dal Sole ci aiutano a capire la correlazione pianeti-metallicità attraverso il diagramma HR."
     metallicity-talk: "L'evoluzione stellare e l'accrescimento di materiale povero di metalli spiegano una correlazione pianeti-metallicità debole."
 
 team:

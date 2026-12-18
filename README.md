@@ -54,6 +54,17 @@ The site lives in the organisation [`siesta-stars-and-planets`](https://github.c
 4. After about a minute the site is at `https://siesta-stars-and-planets.github.io/`.
 5. Add at least one more member of the consortium as owner of the organisation.
 
+## When the site does not update
+
+GitHub sends an e-mail "Publish site: Some jobs were not successful" when the build fails. The live site keeps the previous version until the error is fixed.
+
+1. Open the **Actions** tab, click the failed run, then the **build** job, and expand the step **Run python build.py**. The last lines say what is wrong.
+2. `ERROR: content/<file>.yml is not valid YAML near line N`: look at that line (or the one just above). Most often the indentation does not match the entries around it: every list item in `site.yml` starts with two spaces and a dash, `  - id: ...`.
+3. `WARNING` lines do not stop the build, but tell you about a key missing in a translation, a key with a typo, or a photo or PDF that is not in `assets/`.
+4. Fix the file, commit, and the site is rebuilt.
+
+Tip: when adding a talk, publication or member, copy an existing entry and change its values; that keeps the indentation right. The `id` of a new talk must be written the same way in `site.yml` and under `talks.messages` in the three language files.
+
 ## Opening the site to the public
 
 When the consortium agrees on a first version:

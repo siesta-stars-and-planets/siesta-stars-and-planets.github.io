@@ -34,8 +34,58 @@ def e(text):
 
 
 def load(name):
-    with open(CONTENT / name, encoding="utf-8") as f:
-        return yaml.safe_load(f)
+    """Read a YAML file; on a syntax error, explain where and stop."""
+    try:
+        with open(CONTENT / name, encoding="utf-8") as f:
+            return yaml.safe_load(f)
+    except yaml.YAMLError as err:
+        mark = getattr(err, "problem_mark", None)
+        where = f" near line {mark.line + 1}" if mark else ""
+        print(f"\nERROR: content/{name} is not valid YAML{where}.\n"
+              "  Usual causes: wrong indentation (each level is 2 spaces; list items "
+              "start with '  - ' like the ones above them), a tab instead of spaces, "
+              "or a text containing ': ' without quotes.\n"
+              f"  Details: {err}\n")
+        sys.exit(1)
+
+
+def fill_missing(ref, target, path, lang, extra_ok=False):
+    """Copy keys missing in a translation from the default language, with a warning."""
+    for k, v in ref.items():
+        p = f"{path}.{k}" if path else str(k)
+        if k not in target or target[k] is None:
+            print(f"WARNING: '{p}' is missing in content/{lang}.yml (using the default language)")
+            target[k] = v
+        elif isinstance(v, dict) and isinstance(target[k], dict):
+            fill_missing(v, target[k], p, lang)
+    for k in target:
+        if k not in ref:
+            p = f"{path}.{k}" if path else str(k)
+            print(f"WARNING: '{p}' in content/{lang}.yml does not exist in the default language "
+                  "(typo in the key?)")
+
+
+def check_ids(site, texts, default):
+    """Every talk, publication and member in site.yml needs its texts in the default language."""
+    t = texts[default]
+    checks = [("talks", "talks.messages", t["talks"]["messages"]),
+              ("publications", "publications.results", t["publications"]["results"]),
+              ("members", "team.members", t["team"]["members"])]
+    for section, where, texts_by_id in checks:
+        for item in site.get(section) or []:
+            if item.get("id") not in texts_by_id:
+                print(f"WARNING: {section} id '{item.get('id')}' in content/site.yml has no "
+                      f"'{where}.{item.get('id')}' in content/{default}.yml")
+
+
+def check_files(site):
+    """Warn about photos or slides named in site.yml that are not in assets/."""
+    for m in site.get("members") or []:
+        if m.get("photo") and not (ASSETS / "img" / "team" / m["photo"]).exists():
+            print(f"WARNING: photo '{m['photo']}' of {m['name']} is not in assets/img/team/")
+    for talk in site.get("talks") or []:
+        if talk.get("slides") and not (ASSETS / "talks" / talk["slides"]).exists():
+            print(f"WARNING: slides '{talk['slides']}' of talk '{talk['id']}' are not in assets/talks/")
 
 
 def key_paths(obj, prefix=""):
@@ -47,20 +97,6 @@ def key_paths(obj, prefix=""):
             paths.add(p)
             paths |= key_paths(v, p)
     return paths
-
-
-def check_languages(texts, default):
-    """Warn about keys missing in a translation (compared to the default language)."""
-    ok = True
-    ref = key_paths(texts[default])
-    for lang, t in texts.items():
-        if lang == default:
-            continue
-        missing = sorted(ref - key_paths(t))
-        for m in missing:
-            print(f"WARNING: '{m}' is missing in content/{lang}.yml")
-            ok = False
-    return ok
 
 
 # --------------------------------------------------------------------------
@@ -175,7 +211,7 @@ def build_index(site, texts, lang):
     about = "".join(f"<p>{e(p)}</p>" for p in h["about"])
     how = "".join(f"<li>{e(x)}</li>" for x in h["how"])
     latest = "".join(
-        pub_item(p, t["publications"]["results"][p["id"]], t["publications"]["key_result"])
+        pub_item(p, t["publications"]["results"].get(p["id"], ""), t["publications"]["key_result"])
         for p in site["publications"][:3])
     body = f"""<section class="hero">
   <div class="wrap hero-row">
@@ -267,7 +303,7 @@ def build_research(site, texts, lang):
 def build_publications(site, texts, lang):
     t = texts[lang]
     p = t["publications"]
-    items = "".join(pub_item(x, p["results"][x["id"]], p["key_result"]) for x in site["publications"])
+    items = "".join(pub_item(x, p["results"].get(x["id"], ""), p["key_result"]) for x in site["publications"])
     body = page_head(None, p["title"], p["lead"]) + f"""
 <section class="section">
   <div class="wrap"><ol class="pubs">{items}</ol></div>
@@ -290,7 +326,7 @@ def build_talks(site, texts, lang):
                  f'{e(paper["journal"])} ({e(paper["year"])})</a></p>') if paper else ""
         cards.append(f"""<li class="card talk">
   <h2>{e(talk['title'])}</h2>
-  <p>{e(k['messages'][talk['id']])}</p>
+  <p>{e(k['messages'].get(talk['id'], ''))}</p>
   <p class="talk-meta">{e(k['speaker'])}: {e(talk['speaker'])} · {e(k['venue'])}: {e(venue)}</p>
   {based}
   {slides}
@@ -325,7 +361,7 @@ def build_team(site, texts, lang):
 
     cards = []
     for m in site["members"]:
-        info = tm["members"][m["id"]]
+        info = tm["members"].get(m["id"]) or {"topics": [], "bio": ""}
         inst_key = m.get("institution") or "other"
         inst_name = insts.get(m.get("institution"), tm["institution_tbc"])
         if m.get("photo"):
@@ -430,7 +466,10 @@ def main():
     site = load("site.yml")
     langs = site["languages"]
     texts = {l: load(f"{l}.yml") for l in langs}
-    check_languages(texts, langs[0])
+    for l in langs[1:]:
+        fill_missing(texts[langs[0]], texts[l], "", l)
+    check_ids(site, texts, langs[0])
+    check_files(site)
 
     if OUT.exists():
         shutil.rmtree(OUT)
