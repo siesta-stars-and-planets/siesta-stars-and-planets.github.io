@@ -139,6 +139,13 @@ talks:
     date: "2026-11-10"
     slides: "early_AF_abundances_v2.pdf"
     paper: rocky-debris
+- id: non-solar-talk
+    title: "Non solar-like stars as a probe for planet formation"
+    speaker: Jesús Maldonado Prado
+    venue: "Exoplanets in Italy: status and perspectives, Rome"
+    date: "2025-02-27"
+    slides: "jmaldonado_exopa_non_solar_stars.pdf"
+    paper: metallicity    
   - id: metallicity-talk
     title: "Gas-giant planets in intermediate-mass stars: the role of the host star"
     speaker: Jesús Maldonado Prado
